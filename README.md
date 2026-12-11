@@ -14,6 +14,7 @@
 [![Generic badge](https://img.shields.io/badge/Video-YouTube-red.svg)](https://youtu.be/Z9Xvi7ADRnc?si=fw0NC1d9jh-BJCfR)
 [![Generic badge](https://img.shields.io/badge/Slides-Link-orange.svg)](/Slides_Paracosm.pdf)
 [![Generic badge](https://img.shields.io/badge/Poster-Link-purple.svg)](/eccv_paracosm_poster.pdf)
+[![Papers with Code: SOTA on CIRCO](https://paperswithcode.co/api/v1/papers/2602.00813/leaderboard-badge.svg?eval=46254&live=1)](https://paperswithcode.co/api/v1/papers/2602.00813/leaderboard-badge-link?eval=46254)
 </div>
 
 <!-- <div align="center">
